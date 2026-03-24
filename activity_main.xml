@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#EEEEEE"
+    android:padding="16dp">
+
+    <!-- Hangszer képe -->
+    <ImageView
+        android:id="@+id/imgInstrument"
+        android:layout_width="250dp"
+        android:layout_height="250dp"
+        android:layout_centerInParent="true"
+        android:contentDescription="Hangszer kép"
+        android:src="@drawable/shaker"/>
+
+    <!-- Bal nyíl -->
+    <ImageButton
+        android:id="@+id/btnLeft"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerVertical="true"
+        android:layout_alignParentStart="true"
+        android:background="@null"
+        android:src="@android:drawable/ic_media_previous"
+        android:contentDescription="Previous"/>
+
+    <!-- Jobb nyíl -->
+    <ImageButton
+        android:id="@+id/btnRight"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerVertical="true"
+        android:layout_alignParentEnd="true"
+        android:background="@null"
+        android:src="@android:drawable/ic_media_next"
+        android:contentDescription="Next"/>
+
+    <!-- Hangszer neve -->
+    <TextView
+        android:id="@+id/txtInstrumentName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/imgInstrument"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="16dp"
+        android:text="Shaker"
+        android:textSize="22sp"
+        android:textStyle="bold"/>
+
+    <!-- Rázás visszajelzés -->
+    <TextView
+        android:id="@+id/txtStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/txtInstrumentName"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="12dp"
+        android:text="Rázd meg a telefont!"
+        android:textSize="16sp"/>
+</RelativeLayout>
